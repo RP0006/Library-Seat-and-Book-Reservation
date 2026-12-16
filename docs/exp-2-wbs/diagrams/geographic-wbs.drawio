@@ -1,0 +1,151 @@
+<mxfile host="Electron" agent="OpenAI">
+  <diagram id="geographic-wbs" name="Geographic-based WBS">
+    <mxGraphModel dx="2841" dy="2136" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1500" pageHeight="1394" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="project" parent="1" style="rounded=1;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fillColor=#DCEBFA;strokeColor=#4F81BD;strokeWidth=2;fontSize=17;fontStyle=1;" value="LIBRARY SEAT AND BOOK&lt;br&gt;RESERVATION SYSTEM" vertex="1">
+          <mxGeometry height="92" width="260" x="55" y="651" as="geometry" />
+        </mxCell>
+        <mxCell id="main_trunk" parent="1" style="rounded=0;html=1;fillColor=#7A8793;strokeColor=none;" value="" vertex="1">
+          <mxGeometry height="771" width="2" x="390" y="339" as="geometry" />
+        </mxCell>
+        <mxCell id="root_branch" parent="1" style="rounded=0;html=1;fillColor=#7A8793;strokeColor=none;" value="" vertex="1">
+          <mxGeometry height="2" width="75" x="315" y="696" as="geometry" />
+        </mxCell>
+        <mxCell id="group_0" parent="1" style="rounded=1;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fillColor=#DDEEDC;strokeColor=#70AD67;strokeWidth=1.5;fontSize=14;fontStyle=1;" value="1 Vellore team" vertex="1">
+          <mxGeometry height="58" width="330" x="470" y="310" as="geometry" />
+        </mxCell>
+        <mxCell id="main_branch_0" parent="1" style="rounded=0;html=1;fillColor=#7A8793;strokeColor=none;" value="" vertex="1">
+          <mxGeometry height="2" width="80" x="390" y="338" as="geometry" />
+        </mxCell>
+        <mxCell id="group_branch_0" parent="1" style="rounded=0;html=1;fillColor=#7A8793;strokeColor=none;" value="" vertex="1">
+          <mxGeometry height="2" width="75" x="800" y="338" as="geometry" />
+        </mxCell>
+        <mxCell id="local_trunk_0" parent="1" style="rounded=0;html=1;fillColor=#7A8793;strokeColor=none;" value="" vertex="1">
+          <mxGeometry height="632" width="2" x="875" y="151" as="geometry" />
+        </mxCell>
+        <mxCell id="task_0_0" parent="1" style="rounded=1;whiteSpace=wrap;html=1;align=left;spacingLeft=14;verticalAlign=middle;fillColor=#FFFFFF;strokeColor=#A6A6A6;strokeWidth=1;fontSize=13;" value="&lt;b&gt;1.1&lt;/b&gt;  Requirements and product backlog" vertex="1">
+          <mxGeometry height="48" width="410" x="1030" y="128" as="geometry" />
+        </mxCell>
+        <mxCell id="task_branch_0_0" parent="1" style="rounded=0;html=1;fillColor=#7A8793;strokeColor=none;" value="" vertex="1">
+          <mxGeometry height="2" width="155" x="875" y="151" as="geometry" />
+        </mxCell>
+        <mxCell id="task_0_1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;align=left;spacingLeft=14;verticalAlign=middle;fillColor=#FFFFFF;strokeColor=#A6A6A6;strokeWidth=1;fontSize=13;" value="&lt;b&gt;1.2&lt;/b&gt;  Sprint planning and project documentation" vertex="1">
+          <mxGeometry height="48" width="410" x="1030" y="191" as="geometry" />
+        </mxCell>
+        <mxCell id="task_branch_0_1" parent="1" style="rounded=0;html=1;fillColor=#7A8793;strokeColor=none;" value="" vertex="1">
+          <mxGeometry height="2" width="155" x="875" y="214" as="geometry" />
+        </mxCell>
+        <mxCell id="task_0_2" parent="1" style="rounded=1;whiteSpace=wrap;html=1;align=left;spacingLeft=14;verticalAlign=middle;fillColor=#FFFFFF;strokeColor=#A6A6A6;strokeWidth=1;fontSize=13;" value="&lt;b&gt;2.1&lt;/b&gt;  University SSO integration" vertex="1">
+          <mxGeometry height="48" width="410" x="1030" y="254" as="geometry" />
+        </mxCell>
+        <mxCell id="task_branch_0_2" parent="1" style="rounded=0;html=1;fillColor=#7A8793;strokeColor=none;" value="" vertex="1">
+          <mxGeometry height="2" width="155" x="875" y="277" as="geometry" />
+        </mxCell>
+        <mxCell id="task_0_3" parent="1" style="rounded=1;whiteSpace=wrap;html=1;align=left;spacingLeft=14;verticalAlign=middle;fillColor=#FFFFFF;strokeColor=#A6A6A6;strokeWidth=1;fontSize=13;" value="&lt;b&gt;2.2&lt;/b&gt;  User profiles and role permissions" vertex="1">
+          <mxGeometry height="48" width="410" x="1030" y="317" as="geometry" />
+        </mxCell>
+        <mxCell id="task_branch_0_3" parent="1" style="rounded=0;html=1;fillColor=#7A8793;strokeColor=none;" value="" vertex="1">
+          <mxGeometry height="2" width="155" x="875" y="340" as="geometry" />
+        </mxCell>
+        <mxCell id="task_0_4" parent="1" style="rounded=1;whiteSpace=wrap;html=1;align=left;spacingLeft=14;verticalAlign=middle;fillColor=#FFFFFF;strokeColor=#A6A6A6;strokeWidth=1;fontSize=13;" value="&lt;b&gt;3.2&lt;/b&gt;  Book reservation and hold queue" vertex="1">
+          <mxGeometry height="48" width="410" x="1030" y="380" as="geometry" />
+        </mxCell>
+        <mxCell id="task_branch_0_4" parent="1" style="rounded=0;html=1;fillColor=#7A8793;strokeColor=none;" value="" vertex="1">
+          <mxGeometry height="2" width="155" x="875" y="403" as="geometry" />
+        </mxCell>
+        <mxCell id="task_0_5" parent="1" style="rounded=1;whiteSpace=wrap;html=1;align=left;spacingLeft=14;verticalAlign=middle;fillColor=#FFFFFF;strokeColor=#A6A6A6;strokeWidth=1;fontSize=13;" value="&lt;b&gt;3.3&lt;/b&gt;  Issue, return and overdue fine handling" vertex="1">
+          <mxGeometry height="48" width="410" x="1030" y="443" as="geometry" />
+        </mxCell>
+        <mxCell id="task_branch_0_5" parent="1" style="rounded=0;html=1;fillColor=#7A8793;strokeColor=none;" value="" vertex="1">
+          <mxGeometry height="2" width="155" x="875" y="466" as="geometry" />
+        </mxCell>
+        <mxCell id="task_0_6" parent="1" style="rounded=1;whiteSpace=wrap;html=1;align=left;spacingLeft=14;verticalAlign=middle;fillColor=#FFFFFF;strokeColor=#A6A6A6;strokeWidth=1;fontSize=13;" value="&lt;b&gt;4.2&lt;/b&gt;  Seat availability and concurrent booking" vertex="1">
+          <mxGeometry height="48" width="410" x="1030" y="506" as="geometry" />
+        </mxCell>
+        <mxCell id="task_branch_0_6" parent="1" style="rounded=0;html=1;fillColor=#7A8793;strokeColor=none;" value="" vertex="1">
+          <mxGeometry height="2" width="155" x="875" y="529" as="geometry" />
+        </mxCell>
+        <mxCell id="task_0_7" parent="1" style="rounded=1;whiteSpace=wrap;html=1;align=left;spacingLeft=14;verticalAlign=middle;fillColor=#FFFFFF;strokeColor=#A6A6A6;strokeWidth=1;fontSize=13;" value="&lt;b&gt;4.3&lt;/b&gt;  QR check-in and 15-minute hold expiry" vertex="1">
+          <mxGeometry height="48" width="410" x="1030" y="569" as="geometry" />
+        </mxCell>
+        <mxCell id="task_branch_0_7" parent="1" style="rounded=0;html=1;fillColor=#7A8793;strokeColor=none;" value="" vertex="1">
+          <mxGeometry height="2" width="155" x="875" y="592" as="geometry" />
+        </mxCell>
+        <mxCell id="task_0_8" parent="1" style="rounded=1;whiteSpace=wrap;html=1;align=left;spacingLeft=14;verticalAlign=middle;fillColor=#FFFFFF;strokeColor=#A6A6A6;strokeWidth=1;fontSize=13;" value="&lt;b&gt;5.2&lt;/b&gt;  Occupancy verification and librarian overrides" vertex="1">
+          <mxGeometry height="48" width="410" x="1030" y="632" as="geometry" />
+        </mxCell>
+        <mxCell id="task_branch_0_8" parent="1" style="rounded=0;html=1;fillColor=#7A8793;strokeColor=none;" value="" vertex="1">
+          <mxGeometry height="2" width="155" x="875" y="655" as="geometry" />
+        </mxCell>
+        <mxCell id="task_0_9" parent="1" style="rounded=1;whiteSpace=wrap;html=1;align=left;spacingLeft=14;verticalAlign=middle;fillColor=#FFFFFF;strokeColor=#A6A6A6;strokeWidth=1;fontSize=13;" value="&lt;b&gt;6.1&lt;/b&gt;  Notification channel integration" vertex="1">
+          <mxGeometry height="48" width="410" x="1030" y="695" as="geometry" />
+        </mxCell>
+        <mxCell id="task_branch_0_9" parent="1" style="rounded=0;html=1;fillColor=#7A8793;strokeColor=none;" value="" vertex="1">
+          <mxGeometry height="2" width="155" x="875" y="718" as="geometry" />
+        </mxCell>
+        <mxCell id="task_0_10" parent="1" style="rounded=1;whiteSpace=wrap;html=1;align=left;spacingLeft=14;verticalAlign=middle;fillColor=#FFFFFF;strokeColor=#A6A6A6;strokeWidth=1;fontSize=13;" value="&lt;b&gt;7.3&lt;/b&gt;  Deployment and monitoring setup" vertex="1">
+          <mxGeometry height="48" width="410" x="1030" y="758" as="geometry" />
+        </mxCell>
+        <mxCell id="task_branch_0_10" parent="1" style="rounded=0;html=1;fillColor=#7A8793;strokeColor=none;" value="" vertex="1">
+          <mxGeometry height="2" width="155" x="875" y="781" as="geometry" />
+        </mxCell>
+        <mxCell id="group_1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fillColor=#DDEEDC;strokeColor=#70AD67;strokeWidth=1.5;fontSize=14;fontStyle=1;" value="2 Chennai team" vertex="1">
+          <mxGeometry height="58" width="330" x="470" y="1082" as="geometry" />
+        </mxCell>
+        <mxCell id="main_branch_1" parent="1" style="rounded=0;html=1;fillColor=#7A8793;strokeColor=none;" value="" vertex="1">
+          <mxGeometry height="2" width="80" x="390" y="1110" as="geometry" />
+        </mxCell>
+        <mxCell id="group_branch_1" parent="1" style="rounded=0;html=1;fillColor=#7A8793;strokeColor=none;" value="" vertex="1">
+          <mxGeometry height="2" width="75" x="800" y="1110" as="geometry" />
+        </mxCell>
+        <mxCell id="local_trunk_1" parent="1" style="rounded=0;html=1;fillColor=#7A8793;strokeColor=none;" value="" vertex="1">
+          <mxGeometry height="380" width="2" x="875" y="921" as="geometry" />
+        </mxCell>
+        <mxCell id="task_1_0" parent="1" style="rounded=1;whiteSpace=wrap;html=1;align=left;spacingLeft=14;verticalAlign=middle;fillColor=#FFFFFF;strokeColor=#A6A6A6;strokeWidth=1;fontSize=13;" value="&lt;b&gt;3.1&lt;/b&gt;  Book catalogue and search" vertex="1">
+          <mxGeometry height="48" width="410" x="1030" y="898" as="geometry" />
+        </mxCell>
+        <mxCell id="task_branch_1_0" parent="1" style="rounded=0;html=1;fillColor=#7A8793;strokeColor=none;" value="" vertex="1">
+          <mxGeometry height="2" width="155" x="875" y="921" as="geometry" />
+        </mxCell>
+        <mxCell id="task_1_1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;align=left;spacingLeft=14;verticalAlign=middle;fillColor=#FFFFFF;strokeColor=#A6A6A6;strokeWidth=1;fontSize=13;" value="&lt;b&gt;4.1&lt;/b&gt;  Library floor map and seating zones" vertex="1">
+          <mxGeometry height="48" width="410" x="1030" y="961" as="geometry" />
+        </mxCell>
+        <mxCell id="task_branch_1_1" parent="1" style="rounded=0;html=1;fillColor=#7A8793;strokeColor=none;" value="" vertex="1">
+          <mxGeometry height="2" width="155" x="875" y="984" as="geometry" />
+        </mxCell>
+        <mxCell id="task_1_2" parent="1" style="rounded=1;whiteSpace=wrap;html=1;align=left;spacingLeft=14;verticalAlign=middle;fillColor=#FFFFFF;strokeColor=#A6A6A6;strokeWidth=1;fontSize=13;" value="&lt;b&gt;4.4&lt;/b&gt;  Booking cancellation, renewal and priority holds" vertex="1">
+          <mxGeometry height="48" width="410" x="1030" y="1024" as="geometry" />
+        </mxCell>
+        <mxCell id="task_branch_1_2" parent="1" style="rounded=0;html=1;fillColor=#7A8793;strokeColor=none;" value="" vertex="1">
+          <mxGeometry height="2" width="155" x="875" y="1047" as="geometry" />
+        </mxCell>
+        <mxCell id="task_1_3" parent="1" style="rounded=1;whiteSpace=wrap;html=1;align=left;spacingLeft=14;verticalAlign=middle;fillColor=#FFFFFF;strokeColor=#A6A6A6;strokeWidth=1;fontSize=13;" value="&lt;b&gt;5.1&lt;/b&gt;  Floor, zone, capacity and operating-hour configuration" vertex="1">
+          <mxGeometry height="48" width="410" x="1030" y="1087" as="geometry" />
+        </mxCell>
+        <mxCell id="task_branch_1_3" parent="1" style="rounded=0;html=1;fillColor=#7A8793;strokeColor=none;" value="" vertex="1">
+          <mxGeometry height="2" width="155" x="875" y="1110" as="geometry" />
+        </mxCell>
+        <mxCell id="task_1_4" parent="1" style="rounded=1;whiteSpace=wrap;html=1;align=left;spacingLeft=14;verticalAlign=middle;fillColor=#FFFFFF;strokeColor=#A6A6A6;strokeWidth=1;fontSize=13;" value="&lt;b&gt;6.2&lt;/b&gt;  Expiry, pickup and overdue notification rules" vertex="1">
+          <mxGeometry height="48" width="410" x="1030" y="1150" as="geometry" />
+        </mxCell>
+        <mxCell id="task_branch_1_4" parent="1" style="rounded=0;html=1;fillColor=#7A8793;strokeColor=none;" value="" vertex="1">
+          <mxGeometry height="2" width="155" x="875" y="1173" as="geometry" />
+        </mxCell>
+        <mxCell id="task_1_5" parent="1" style="rounded=1;whiteSpace=wrap;html=1;align=left;spacingLeft=14;verticalAlign=middle;fillColor=#FFFFFF;strokeColor=#A6A6A6;strokeWidth=1;fontSize=13;" value="&lt;b&gt;7.1&lt;/b&gt;  Integration, security and performance testing" vertex="1">
+          <mxGeometry height="48" width="410" x="1030" y="1213" as="geometry" />
+        </mxCell>
+        <mxCell id="task_branch_1_5" parent="1" style="rounded=0;html=1;fillColor=#7A8793;strokeColor=none;" value="" vertex="1">
+          <mxGeometry height="2" width="155" x="875" y="1236" as="geometry" />
+        </mxCell>
+        <mxCell id="task_1_6" parent="1" style="rounded=1;whiteSpace=wrap;html=1;align=left;spacingLeft=14;verticalAlign=middle;fillColor=#FFFFFF;strokeColor=#A6A6A6;strokeWidth=1;fontSize=13;" value="&lt;b&gt;7.2&lt;/b&gt;  User acceptance and usability validation" vertex="1">
+          <mxGeometry height="48" width="410" x="1030" y="1276" as="geometry" />
+        </mxCell>
+        <mxCell id="task_branch_1_6" parent="1" style="rounded=0;html=1;fillColor=#7A8793;strokeColor=none;" value="" vertex="1">
+          <mxGeometry height="2" width="155" x="875" y="1299" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
